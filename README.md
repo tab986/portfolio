@@ -1,62 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio
 
-## Getting Started
+My personal portfolio website: who I am, the projects I've built and how to reach me.
 
-First, run the development server:
+**Live:** [portfolio.abdalrhmn.workers.dev](https://portfolio.abdalrhmn.workers.dev)
+
+## Features
+
+- 3D hero scene built with Three.js and React Three Fiber
+- Smooth scroll and text animations with GSAP
+- Interactive terminal-style summary of my work
+- Project cards for my main products, with links to the live apps
+- Contact section with quick links
+- SEO basics: Open Graph image, sitemap and robots.txt
+
+## Tech stack
+
+- **Framework:** Next.js (App Router), React, TypeScript
+- **Styling:** Tailwind CSS, shadcn/ui, Radix UI
+- **Animation and 3D:** GSAP, Three.js, React Three Fiber, Drei, Rapier
+- **Deployment:** Cloudflare Workers through OpenNext
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Cloudflare Workers
-
-This app deploys with [`@opennextjs/cloudflare`](https://opennext.js.org/cloudflare) and Wrangler.
-
-Build the Worker locally (no Cloudflare account required):
+## Deploy to Cloudflare Workers
 
 ```bash
-npm run build:cloudflare
+npm run preview   # build and preview on the Workers runtime
+npm run deploy    # build and deploy
 ```
 
-Preview it in the Workers runtime:
+## Author
 
-```bash
-npm run preview
-```
-
-Deploy:
-
-```bash
-npm run deploy
-```
-
-`npm run deploy` needs a Cloudflare API token with the **Edit Cloudflare Workers** permission, plus the account id if Wrangler cannot infer it. Create a token at [dash.cloudflare.com/profile/api-tokens](https://dash.cloudflare.com/profile/api-tokens) from the Edit Cloudflare Workers template, then:
-
-```bash
-export CLOUDFLARE_API_TOKEN=...
-export CLOUDFLARE_ACCOUNT_ID=...   # account id from the dashboard URL or Workers overview
-npm run deploy
-```
-
-You can also connect the GitHub repository in the [Cloudflare dashboard](https://developers.cloudflare.com/workers/ci-cd/builds/) so merges to `main` build and deploy automatically. The Worker name is `portfolio` (`wrangler.jsonc`). No R2 bucket is required: prerendered pages use the static-assets incremental cache.
+Abdalrhman Anwar, freelance full-stack developer in Baghdad.
+[LinkedIn](https://www.linkedin.com/in/abdalrhmn-anwar-764679279) · [GitHub](https://github.com/tab986)
